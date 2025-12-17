@@ -104,10 +104,10 @@ class EnemyBoss(Enemy):
             super().attack(target)
             self.counter += 1
         else:
-            self.__super_attack__(target)
+            self.__super_attack(target)
             self.counter = 0
 
-    def __super_attack__(self, target):
+    def __super_attack(self, target):
         if self.health > 0:
             super_damage = self.damage + self.health * 0.2
             print(f"-Супер атака от {self.name}!-")
